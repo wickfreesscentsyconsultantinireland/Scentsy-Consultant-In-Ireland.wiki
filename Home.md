@@ -1,0 +1,1 @@
+Welcome to the Scentsy-Consultant-In-Ireland wiki! If you are looking to buy Scentsy in Ireland then buy from this website with direct shipping to Ireland, UK and some countries in Europe - [Scentsy Ireland Independant Consultant](https://wick-freecandles.scentsy.ie/)
